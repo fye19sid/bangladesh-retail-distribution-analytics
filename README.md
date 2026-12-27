@@ -26,7 +26,7 @@ Generative AI was integrated into the analytical workflow to support SQL and DAX
 | Geographical coverage | 86.42% |
 | Interactive report pages | 5 |
 
-[View the complete report (PDF)](power_bi/reports/Bangladesh_Retail_Distribution_Analytics_Report.pdf) · [Power BI report and page previews](#power-bi-report) · [Semantic model and deployment evidence](#power-bi-deployment-and-validation)
+[View the complete report (PDF)](power_bi/reports/bangladesh_retail_distribution_analytics_report.pdf) · [Power BI report and page previews](#power-bi-report) · [Semantic model and deployment evidence](#power-bi-deployment-and-validation)
 
 ![Executive Overview — national KPIs and target allocation breakdowns](power_bi/screenshots/01_executive_overview.png)
 
@@ -516,7 +516,7 @@ The executive summary represents a national-level snapshot. Dynamic reporting ac
 
 The report translates the analytical model into five complementary decision-support pages. All figures distinguish assigned and unassigned targets, missing and zero values, and planned allocations from realized commercial results.
 
-The [five-page PDF export](power_bi/reports/Bangladesh_Retail_Distribution_Analytics_Report.pdf) and page screenshots provide public portfolio previews. They are static snapshots; scrollable visuals may not show every row or category, and drill-down and slicer interactions are available only in the interactive report.
+The [five-page PDF export](power_bi/reports/bangladesh_retail_distribution_analytics_report.pdf) and page screenshots provide public portfolio previews. They are static snapshots; scrollable visuals may not show every row or category, and drill-down and slicer interactions are available only in the interactive report.
 
 ### 1. Executive Overview
 
