@@ -591,19 +591,24 @@ The report and semantic model were published to a private Power BI Service works
 
 ### Refresh Evidence
 
-A manual refresh completed successfully on 28 December 2026.
+Both on-demand and scheduled refresh operations were successfully validated on 28 December 2026.
 
-| Refresh Component | Reported Duration | Status |
-|---|---:|---|
-| Data refresh | 3m 8s | Completed |
-| Query cache refresh | 1s | Completed |
-| Overall refresh operation | 3m 12s | Completed |
+| Refresh Component | On-Demand Refresh | Scheduled Refresh |
+|---|---:|---:|
+| Data refresh | 3m 8s | 2m 54s |
+| Query cache refresh | 1s | Less than 1s |
+| Overall refresh operation | 3m 12s | 8m 47s |
+| Status | Completed | Completed |
 
-![Redacted Power BI refresh history](power_bi/technical_documentation/powerbi_refresh_history.png)
+![On-demand refresh history](power_bi/technical_documentation/powerbi_refresh_history.png)
 
-Report KPI values were checked after refreshing and remained consistent with the validated Desktop and SQL results. A scheduled refresh was configured; successful execution of the first scheduled refresh has not yet been independently verified.
+![Scheduled refresh history](power_bi/technical_documentation/powerbi_scheduled_refresh_history.png)
 
-The data snapshot is static. Refresh testing demonstrates deployment and connectivity rather than a continuously updated operational reporting pipeline. The report and semantic model are privately hosted; public access is provided through the PDF, screenshots and documentation, not a public interactive Service link.
+All executive KPI values were independently revalidated following both refresh operations and remained consistent with the PostgreSQL analytical results.
+
+Recurring scheduled refresh was subsequently disabled because the source dataset represents a static analytical snapshot. On-demand refresh remains available through the configured gateway.
+
+The report and semantic model are privately hosted; public access is provided through the PDF, screenshots and documentation rather than a public interactive Service link.
 
 ### Power BI Competencies Demonstrated
 
@@ -753,7 +758,7 @@ The original source files can be downloaded directly from the cited dataset publ
 - Anonymized product, brand and retail category identifiers limit interpretation of product-specific commercial characteristics.
 - Zila-level map markers represent aggregated geocoded shops using average coordinates; they do not represent individual shop locations or precise administrative centroids.
 - Static report exports cannot reproduce dynamic filter context, scrolling or drill-down; small chart labels may be rounded.
-- Service-side refresh was validated on demand in the local deployment environment. Scheduled refresh execution remains unverified, and the recorded duration is not a general performance guarantee.
+- Both on-demand and scheduled refresh operations were successfully validated in the local deployment environment. Recorded refresh durations are specific to that environment and do not constitute general performance guarantees.
 
 ## Project Status
 
@@ -762,7 +767,7 @@ The original source files can be downloaded directly from the cited dataset publ
 | Phase 1 — Data Ingestion and Validation | Completed |
 | Phase 2 — Data Cleaning and Transformation | Completed |
 | Phase 3 — Business Analysis | Completed |
-| Phase 4 — Business Intelligence Reporting and Visualization | Completed — report and manual refresh validated; scheduled execution pending |
+| Phase 4 — Business Intelligence Reporting and Visualization | Completed |
 
 **Project commencement:** December 6, 2026
 
@@ -770,7 +775,9 @@ The original source files can be downloaded directly from the cited dataset publ
 
 **Power BI report development and initial service deployment:** December 28, 2026
 
-**Portfolio status:** SQL and Power BI implementation completed; successful scheduled refresh execution remains pending validation.
+**Project completed:** December 28, 2026
+
+**Portfolio status:** Completed — SQL development, Power BI implementation, service deployment, on-demand and scheduled refresh validation, and public GitHub documentation.
 
 ## Dataset Attribution
 
